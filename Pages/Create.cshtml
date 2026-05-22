@@ -1,0 +1,23 @@
+@page
+@model RegisterModel
+<div>
+
+    <a href="Index" class="btn btn-primary mb-3">Back to List</a>
+    <form method="post" class="d-flex  flex-column gap-2"  ">
+        
+           
+        <input type="Text" placeholder="Enter Name" class="form-control" asp-for="CustomerName"/>
+
+        <input type="Text" placeholder="Product Name" class="form-control" asp-for="ProductName" />
+
+        <input type="Text" placeholder="Quantity" class="form-control" asp-for="Quantity" />
+
+        <input type="Text" placeholder="Price" class="form-control" asp-for="Price" />
+
+        <input type="Text" placeholder="Order Date" class="form-control" asp-for="OrderDate" />
+
+      <button type="submit" class="btn btn-success btn-sm w-auto px-3">
+    Save
+</button>
+    </form>
+</div>
