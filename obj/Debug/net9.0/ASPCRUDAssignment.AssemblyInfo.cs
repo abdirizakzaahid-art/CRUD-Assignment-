@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ASPCRUDAssignment")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+da5462b1295c843a1de87105b38007a2a2382fe4")]
 [assembly: System.Reflection.AssemblyProductAttribute("ASPCRUDAssignment")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ASPCRUDAssignment")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
